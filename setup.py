@@ -16,6 +16,6 @@ setup(
         'httpext>=0.1.3',
         'langutil>=0.1.4',
         'osextension>=0.1.2',
-        'sh==1.09',
+        'sh==2.2.4',
     ],
 )
